@@ -1,7 +1,7 @@
 # Menu
 * [Home][home]
 * [Docs][docs]
-  * [Docs1][docs1]
+  - [Docs1][docs1]
 
 
 
